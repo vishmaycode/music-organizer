@@ -1,0 +1,7 @@
+__pycache__
+.env
+venv
+logs
+music_organized
+music_source
+serviceAccount.json
